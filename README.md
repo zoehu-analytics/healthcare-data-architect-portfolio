@@ -95,5 +95,5 @@ This project addresses real-world healthcare data challenges:
 
 ## About the Author
 
-**Zoe (Honglin) Hu** — MS Statistics, University of Washington  
+**Zoe Hu** — MS Statistics, University of Washington  
 Returning professional with experience at T-Mobile and Walmart in data analysis, statistical modeling, and data infrastructure. Building toward a Data Architect role by combining deep analytical expertise with healthcare data platform skills.
